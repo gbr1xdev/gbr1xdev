@@ -1,10 +1,10 @@
-# Olá, eu sou Gabriel Urbano 👋
+# Olá, eu sou Gabriel Urbano 
 
 Meu foco é **back-end com Java e Spring Boot**, em busca da primeira oportunidade na área.
 
 Aprendo construindo: cada assunto que estudo vira uma funcionalidade em um **projeto real**, com testes, Docker e pull request.
 
-> 🎯 *Meu objetivo é criar APIs seguras, testadas e fáceis de rodar em qualquer lugar.*
+> Meu objetivo é criar APIs seguras, testadas e fáceis de rodar em qualquer lugar.
 
 <br>
 
