@@ -2,7 +2,7 @@
 
 Hello, my name is Gabriel, I'm a Brazilian software engineer focused on backend development with Java and Spring Boot, currently looking for my first opportunity in the field.
 
-I learn by building. My main project is [ShopTech](https://github.com/gbr1xdev/ShopTech), an e-commerce REST API with catalog, cart, orders and payments, featuring JWT authentication, 240+ automated tests, Docker and CI.
+I learn by building. My main project is [ShopTech](https://github.com/gbr1xdev/ShopTech), an e-commerce REST API with catalog, cart, orders and payments, featuring JWT authentication, 250+ automated tests, Docker and CI.
 
 I'll soon be studying Systems Analysis and Development at FIAP.
 
