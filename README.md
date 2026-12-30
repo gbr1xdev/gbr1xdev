@@ -1,4 +1,4 @@
-# Olá, eu sou Gabriel Urbano 
+Gabriel Urbano
 
 Meu foco é **back-end com Java e Spring Boot**, em busca da primeira oportunidade na área.
 
